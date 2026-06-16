@@ -1,0 +1,13 @@
+com/example/catalog/service/ProductService.class
+com/example/catalog/controller/ProductController.class
+com/example/catalog/dto/ErrorResponse$FieldError.class
+com/example/catalog/exception/GlobalExceptionHandler.class
+com/example/catalog/repository/ProductRepository.class
+com/example/catalog/model/Product$ProductBuilder.class
+com/example/catalog/mapper/ProductMapper.class
+com/example/catalog/config/OpenApiConfig.class
+com/example/catalog/dto/ProductDto.class
+com/example/catalog/dto/ErrorResponse.class
+com/example/catalog/exception/ResourceNotFoundException.class
+com/example/catalog/model/Product.class
+com/example/catalog/CatalogApplication.class

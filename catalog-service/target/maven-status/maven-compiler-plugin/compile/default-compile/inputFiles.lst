@@ -1,0 +1,11 @@
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/repository/ProductRepository.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/service/ProductService.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/mapper/ProductMapper.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/controller/ProductController.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/config/OpenApiConfig.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/dto/ProductDto.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/dto/ErrorResponse.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/model/Product.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/exception/ResourceNotFoundException.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/exception/GlobalExceptionHandler.java
+/workspaces/githib-copilot/catalog-service/src/main/java/com/example/catalog/CatalogApplication.java

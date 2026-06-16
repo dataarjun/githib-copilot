@@ -1,0 +1,5 @@
+com/example/catalog/service/ProductServiceTest$Delete.class
+com/example/catalog/service/ProductServiceTest.class
+com/example/catalog/service/ProductServiceTest$Create.class
+com/example/catalog/controller/ProductControllerIT.class
+com/example/catalog/service/ProductServiceTest$FindById.class
